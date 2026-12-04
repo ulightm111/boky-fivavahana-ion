@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /search
+Disallow: /favorites
+Disallow: /settings
+
+Sitemap: https://boky-fivavahana.netlify.app/sitemap.xml
