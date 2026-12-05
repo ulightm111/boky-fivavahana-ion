@@ -22,7 +22,9 @@
         <ion-card-content>
           <p class="description">
             Natao hampiasaina amin'ny litorjia sy hira anglikana raha sendra tsy
-            eo ny boky.
+            eo ny boky.<br />
+            Fananan'ny Eklesia Episkopaly Malagasy (EEM) ny boky ka tsy azo
+            adika na amidy tsy misy alalana.
           </p>
         </ion-card-content>
       </ion-card>
