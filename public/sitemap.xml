@@ -3,4 +3,25 @@
   <url>
     <loc>https://boky-fivavahana.netlify.app/books</loc>
   </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/about</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/1</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/2</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/3</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/4</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/5</loc>
+  </url>
+  <url>
+    <loc>https://boky-fivavahana.netlify.app/books/6</loc>
+  </url>
 </urlset>
