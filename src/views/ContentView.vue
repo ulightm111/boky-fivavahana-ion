@@ -274,6 +274,7 @@ const isFullScreen = ref(false);
 
 const toggleFullScreen = (event: MouseEvent) => {
   if (displayMode.value === "subsections") return;
+  if (window.getSelection()?.toString()) return;
 
   const target = event.target as HTMLElement;
   if (
@@ -600,6 +601,8 @@ const zoomOut = () => {
   min-height: 100%;
   transform: translate3d(0, 0, 0);
   backface-visibility: hidden;
+  user-select: text;
+  -webkit-user-select: text;
 }
 
 .swipe-preview {
